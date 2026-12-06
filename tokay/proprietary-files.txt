@@ -80,12 +80,12 @@ product/lib64/libdmengine.so;SYMLINK=product/priv-app/DMService/lib/arm64/libdme
 product/lib64/libdmjavaplugin.so;SYMLINK=product/priv-app/DMService/lib/arm64/libdmjavaplugin.so
 product/priv-app/CarrierSettings/CarrierSettings.apk;PRESIGNED
 product/priv-app/CarrierWifi/CarrierWifi.apk;PRESIGNED
-product/priv-app/ConnMO/ConnMO.apk
-product/priv-app/DCMO/DCMO.apk
-product/priv-app/DMService/DMService.apk
-product/priv-app/DiagMon/DiagMon.apk
+product/priv-app/ConnMO/ConnMO.apk;PRESIGNED
+product/priv-app/DCMO/DCMO.apk;PRESIGNED
+product/priv-app/DMService/DMService.apk;PRESIGNED
+product/priv-app/DiagMon/DiagMon.apk;PRESIGNED
 product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
-product/priv-app/TetheringEntitlement/TetheringEntitlement.apk
+product/priv-app/TetheringEntitlement/TetheringEntitlement.apk;PRESIGNED
 
 # Satellite
 product/etc/default-permissions/default-permissions-stargate.xml
@@ -103,7 +103,7 @@ product/etc/permissions/com.verizon.services.xml
 product/etc/permissions/features-verizon.xml
 product/etc/sysconfig/allowlist_com.android.omadm.service.xml
 product/priv-app/AppDirectedSMSService/AppDirectedSMSService.apk;PRESIGNED
-product/priv-app/OemDmTrigger/OemDmTrigger.apk
+product/priv-app/OemDmTrigger/OemDmTrigger.apk;PRESIGNED
 product/priv-app/WfcActivation/WfcActivation.apk;PRESIGNED
 
 # system_ext partition
@@ -184,7 +184,7 @@ system_ext/framework/RadioConfigLib.jar
 system_ext/framework/google-ril.jar
 system_ext/priv-app/CarrierSetup/CarrierSetup.apk;PRESIGNED
 system_ext/priv-app/ConnectivityThermalPowerManager/ConnectivityThermalPowerManager.apk
-system_ext/priv-app/EuiccGoogleOverlay/EuiccGoogleOverlay.apk
+system_ext/priv-app/EuiccGoogleOverlay/EuiccGoogleOverlay.apk;PRESIGNED
 system_ext/priv-app/EuiccSupportPixel-P23/DKA_0302_24.up
 system_ext/priv-app/EuiccSupportPixel-P23/DKA_0303_02x_24.up
 system_ext/priv-app/EuiccSupportPixel-P23/DKA_0303_03x_24.up
@@ -205,7 +205,7 @@ system_ext/priv-app/OemRilService/OemRilService.apk;PRESIGNED
 # Satellite
 system_ext/etc/permissions/privapp-permissions-satellite.xml
 system_ext/priv-app/PixelSatelliteService/PixelSatelliteService.apk
-system_ext/priv-app/VendorSatelliteService/VendorSatelliteService.apk
+system_ext/priv-app/VendorSatelliteService/VendorSatelliteService.apk;PRESIGNED
 
 # VINTF
 system_ext/etc/vintf/aocx_framework_compatibility_matrix_system_ext
