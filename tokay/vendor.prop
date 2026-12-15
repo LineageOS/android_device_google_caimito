@@ -38,7 +38,7 @@ persist.vendor.ril.use_radio_hal=2.2
 ro.vendor.ril.use_radio_hal=2.2
 
 # SVN
-ro.vendor.build.svn=67
+ro.vendor.build.svn=71
 
 # Vibrator
 persist.vendor.vibrator.hal.context.scale=60
@@ -48,4 +48,4 @@ ro.vendor.vibrator.hal.loc.coeff=2.8
 vendor.audio.hapticgenerator.distortion.output.gain=0.48
 
 # Wi-Fi
-ro.vendor.wifi.model=bcm4390
+ro.wifi.model=bcm4390
