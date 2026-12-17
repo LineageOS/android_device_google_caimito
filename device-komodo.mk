@@ -38,6 +38,7 @@ PRODUCT_PACKAGES += \
     TeleServiceOverlayVendorCaimito
 
 PRODUCT_PACKAGES += \
+    DeviceAsWebcamKomodo \
     DMServiceOverlayVendorKomodo \
     FrameworkResOverlayVendorKomodo \
     PixelDisplayServiceOverlayProductKomodo \
